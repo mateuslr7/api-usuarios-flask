@@ -1,0 +1,17 @@
+# ambiente virtual
+venv/
+
+# cache python
+__pycache__/
+*.pyc
+*.pyo
+
+# variáveis de ambiente
+.env
+
+# vscode
+.vscode/
+
+# sistema
+.DS_Store
+Thumbs.db

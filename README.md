@@ -48,6 +48,21 @@ api-usuarios
 - Filtros por nome e email
 - Arquitetura modular (Routes + Services)
 
+## Configuração do ambiente
+
+Crie um arquivo `.env` baseado no `.env.example`.
+
+Exemplo:
+
+```env
+DB_HOST=localhost
+DB_PORT=3306
+DB_USER=root
+DB_PASSWORD=123456
+DB_NAME=api_usuarios
+
+JWT_SECRET_KEY=sua_chave_secreta
+
 ---
 
 ## Autenticação
@@ -63,6 +78,19 @@ access_token
 
 Esse token deve ser enviado no header das requisições:
 Authorization: Bearer SEU_TOKEN
+
+
+---
+
+## Subir para o GitHub
+
+Agora faça:
+
+```bash
+git add .
+git commit -m "Adiciona .env.example para configuração do ambiente"
+git push
+
 
 ---
 
